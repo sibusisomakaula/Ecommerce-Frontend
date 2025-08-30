@@ -1,5 +1,5 @@
 <template>
-    <div> Add Category</div>  
+    <div> </div>  
         <div class="container">
           <div class="row">
             <div class="text-center">
@@ -16,7 +16,7 @@
             </div>
             <div class="form-group">
               <label > Description</label>
-              <input type="text" class="form-control" v-model="description"/>
+              <textarea type="text" class="form-control" v-model="description"/>
             </div>
             <div class="form-group">
               <label >Image</label>
@@ -43,6 +43,7 @@ export default {
   methods:{
     addCategory(){
        console.log(this.CategoryName,this.description);
+       
     },
   },
 };

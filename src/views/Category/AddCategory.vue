@@ -12,17 +12,17 @@
             <form>
             <div class="form-group">
               <label >CategoryName</label>
-              <input type="text" class="form-control"/>
+              <input type="text" class="form-control" v-model="categoryName"/>
             </div>
             <div class="form-group">
               <label > Description</label>
-              <input type="text" class="form-control"/>
+              <input type="text" class="form-control" v-model="description"/>
             </div>
             <div class="form-group">
               <label >Image</label>
-              <input type="file" class="form-control">
+              <input type="text" class="form-control" v-model="imageUrl"/>
             </div>
-            <button type="submit" class="btn btn-primary">Submit</button>
+            <button type="button" class="btn btn-primary" @click="addCategory">Submit</button>
           </form></div> 
           <div class="col-3"></div>
          
@@ -30,9 +30,21 @@
 </div>  
 </template>
 <script>
+//const axios = require("axios");
 export default {
-  setup() {},
-    
+  data() {
+    return{
+
+      categoryName:"",
+      description:"",
+      imageUrl:""
+    };
+  },
+  methods:{
+    addCategory(){
+       console.log(this.CategoryName,this.description);
+    },
+  },
 };
 
 </script>

@@ -1,5 +1,8 @@
 <template>
   <nav>
+     <header>
+      <img src="@/assets/logo.png" alt="Logo" style="width:80px; height:auto;" />
+    </header>
     <router-link to="/">Home</router-link> |
     <router-link to="/about">About</router-link>
   </nav>
